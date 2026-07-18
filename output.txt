@@ -1,0 +1,93 @@
+Spam/Ham counts:
+label
+ham     4827
+spam     747
+Name: count, dtype: int64
+
+Spam/Ham proportions:
+label
+ham     0.866
+spam    0.134
+Name: proportion, dtype: float64
+
+Tokens:
+0    [jurong, point, crazy, available, bugis, n, gr...
+1                         [ok, lar, joke, wif, u, oni]
+2    [free, entry, wkly, comp, win, fa, cup, final,...
+Name: tokens, dtype: object
+
+Text:
+0    jurong point crazy available bugis n great wor...
+1                                ok lar joke wif u oni
+2    free entry wkly comp win fa cup final tkts tex...
+Name: text, dtype: object
+
+Training set size: 4459
+Test set size: 1115
+
+Training set proportions:
+label
+ham     0.866
+spam    0.134
+Name: proportion, dtype: float64
+
+Test set proportions:
+label
+ham     0.866
+spam    0.134
+Name: proportion, dtype: float64
+
+--- Small dataset (500 messages) ---
+
+Naive Bayes:
+  Accuracy:  0.883
+  Precision: 1.000
+  Recall:    0.128
+  F1 Score:  0.226
+
+Logistic Regression:
+  Accuracy:  0.868
+  Precision: 1.000
+  Recall:    0.013
+  F1 Score:  0.026
+
+--- Full dataset ---
+
+Naive Bayes:
+  Accuracy:  0.970
+  Precision: 0.991
+  Recall:    0.779
+  F1 Score:  0.872
+
+Logistic Regression:
+  Accuracy:  0.970
+  Precision: 0.991
+  Recall:    0.779
+  F1 Score:  0.872
+
+Comparison Table (Full Dataset):
+           Naive Bayes  Logistic Regression
+accuracy         0.970                0.970
+precision        0.991                0.991
+recall           0.779                0.779
+f1               0.872                0.872
+
+Naive Bayes Confusion Matrix:
+      ham  spam
+ham   965     1
+spam   33   116
+
+Logistic Regression Confusion Matrix:
+      ham  spam
+ham   965     1
+spam   33   116
+
+Best model: Naive Bayes
+
+--- Testing New Messages ---
+
+Input: "URGENT! You have won a 1 week FREE membership. Call 09061701461 to claim now."
+Model output: spam
+
+Input: "Hey, are we still on for lunch tomorrow at 1?"
+Model output: ham
